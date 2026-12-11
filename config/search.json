@@ -1,0 +1,7 @@
+{
+  "_note": "Default roles, derived from the master resume. Edit freely; the matcher only uses this file.",
+  "titles_include": ["python", "backend", "back-end", "full stack", "fullstack", "django", "fastapi", "ai evaluation", "llm", "data engineer", "machine learning", "ml engineer"],
+  "titles_exclude": ["senior staff", "principal", "director", "vp ", "intern", "sales", "recruiter"],
+  "locations_include": ["remote", "india", "gurugram", "noida", "delhi", "bengaluru", "bangalore", "hyderabad", "pune", "dubai", "uae", "global"],
+  "remote_ok": true
+}

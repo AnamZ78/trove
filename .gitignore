@@ -1,0 +1,7 @@
+# Personal data: never commit
+config/profile.json
+queue/*.json
+!queue/.gitkeep
+*.xlsx
+__pycache__/
+.pytest_cache/
