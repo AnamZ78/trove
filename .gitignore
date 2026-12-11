@@ -5,3 +5,4 @@ queue/*.json
 *.xlsx
 __pycache__/
 .pytest_cache/
+data/seen.json
